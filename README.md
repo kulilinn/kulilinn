@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hangjiang Guo
 
-<!--
-**kulilinn/kulilinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend & AI Agent Engineer**
 
-Here are some ideas to get you started:
+I build reliable backend and developer-facing systems with **Go**, **Rust**, and **TypeScript**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Distributed real-time systems with HTTP/gRPC APIs, WebSocket, PostgreSQL, Redis, Kafka, and etcd
+- AI Agent runtimes with tool execution, approvals, checkpoints, interruption recovery, and sandbox boundaries
+- Product delivery across backend services, React/TypeScript applications, and real-time collaboration workflows
+
+## Current focus
+
+- **Go** services for live-streaming and real-time interaction, including API compatibility, migration tooling, and operational workflows
+- **Rust** runtime engineering for local AI Agents, including durable execution and failure recovery
+- **TypeScript / React** interfaces for real-time products and internal tools
+
+I am based in Chengdu, China and open to relocate to **Japan in April 2027**. I am comfortable with English technical interviews, architecture discussions, and engineering documentation.
+
+## Selected engineering themes
+
+- Distributed state and message delivery
+- Idempotency, reconciliation, and observable failure handling
+- Tool protocols, human-in-the-loop approval, and long-task verification
+- Clear interfaces between product code, infrastructure, and platform constraints
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/hangjiang-guo/)
+- [Email](mailto:hangjiang.guo0731@gmail.com)
